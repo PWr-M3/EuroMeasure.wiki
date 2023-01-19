@@ -1,0 +1,1 @@
+Spectrometer modules comply to the Eurorack 10cm standard, dimension wise. 
